@@ -2,9 +2,19 @@
 <html lang="en">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Gyeonghun Kim</title>
+    <title>Gyeonghun Kim | Robot Learning</title>
     <meta name="author" content="Gyeonghun Kim">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Gyeonghun Kim studies robot learning and memory for manipulation at Seoul National University's Scalable Robot Learning Lab.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kimspacehuni.github.io/">
+    <meta property="og:title" content="Gyeonghun Kim | Robot Learning">
+    <meta property="og:description" content="Research on robot learning and memory for manipulation, including HeLM.">
+    <meta property="og:image" content="https://kimspacehuni.github.io/images/social-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="626">
+    <meta property="og:image:alt" content="HeLM uses language memory to help a robot press red, green, and blue buttons in order.">
+    <meta name="twitter:card" content="summary_large_image">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,6 +54,7 @@
         h2 { font-size: 22px; margin-top: 30px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
         .papertitle { font-weight: 700; }
         img { max-width: 100%; height: auto; }
+        .thumb-cell img { width: 100%; }
 
         /* Honor the specified column widths regardless of image size */
         .header-table, .entry-table, .news-table { table-layout: fixed; }
@@ -90,12 +101,11 @@
             .photo-cell { text-align: center; padding: 0 0 10px 0 !important; }
             .photo-cell img { max-width: 200px; }
             .thumb-cell { text-align: center; padding: 10px 20px 0 20px !important; }
-            .thumb-cell img { max-width: 220px; width: auto !important; }
+            .thumb-cell img { max-width: 220px; }
             .desc-cell { padding: 10px 20px !important; }
         }
     </style>
     
-    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>
         function copyEmail(e) {
             e.preventDefault();
@@ -190,7 +200,7 @@
                 <tbody>
                 <tr>
                     <td class="thumb-cell" style="padding:16px;width:20%;vertical-align:middle">
-                        <img src="images/paper1_thumb.png" width="100%">
+                        <img src="images/paper1_thumb.jpg" width="640" height="640" alt="HeLM mascot, a robot in front of a ship's wheel" loading="lazy">
                     </td>
                     <td class="desc-cell" style="padding:20px;width:80%;vertical-align:middle">
                         <span class="papertitle">HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation</span>
@@ -208,7 +218,7 @@
                 </tr>
                 <tr>
                     <td class="thumb-cell" style="padding:16px;width:20%;vertical-align:middle">
-                        <img src="images/paper2_thumb.png" width="100%">
+                        <img src="images/paper2_thumb.png" width="2188" height="672" alt="LoRA-SP diagram showing its adapter architecture, rank selection, and pruning" loading="lazy">
                     </td>
                     <td class="desc-cell" style="padding:20px;width:80%;vertical-align:middle">
                         <a href="https://dhkim-furiosa.github.io/LoRA-SP/"><span class="papertitle">Adaptive Capacity Allocation for Vision Language Action Fine-tuning</span></a>
@@ -231,7 +241,7 @@
             <table class="entry-table reveal" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                 <tbody>
                 <tr>
-                    <td class="thumb-cell" style="padding:20px;width:25%;vertical-align:middle"><img src="images/project_thumb.png" width="100%"></td>
+                    <td class="thumb-cell" style="padding:20px;width:25%;vertical-align:middle"><img src="images/project_thumb.png" width="782" height="416" alt="HRL-LoRA architecture and discovered subtasks for approaching, grasping, and moving an object" loading="lazy"></td>
                     <td class="desc-cell" style="padding:20px;width:75%;vertical-align:middle">
                         <span class="papertitle">HRL-LoRA: Hierarchical RL for Consistent Subtask Discovery in VLAs</span>
                         <br>
